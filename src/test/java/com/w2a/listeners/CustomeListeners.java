@@ -6,6 +6,7 @@ import org.testng.ITestResult;
 
 import com.aventstack.extentreports.Status;
 import com.w2a.base.TestBase;
+import com.w2a.utilities.EmailUtil;
 import com.w2a.utilities.TestUtil;
 
 public class CustomeListeners extends TestBase implements ITestListener {
@@ -65,5 +66,19 @@ public class CustomeListeners extends TestBase implements ITestListener {
 	public void onFinish(ITestContext context) {
 
 		rep.flush(); // ✅ VERY IMPORTANT
+
+		// Email Trigger
+		int total = context.getAllTestMethods().length;
+		int passed = context.getPassedTests().size();
+		int failed = context.getFailedTests().size();
+		int skipped = context.getSkippedTests().size();
+
+		String htmlMessage = EmailUtil.generateEmailBody(total, passed, failed, skipped);
+
+		String reportPath = System.getProperty("user.dir") + "\\target\\surefire-reports\\html\\extent-report.html";
+		String subject = "Automation Test report";
+//		String message = "test Execution Completed.\n" + "Passed: " + context.getPassedTests().size() + "\n" + "Failed "
+//				+ context.getFailedTests().size();
+		EmailUtil.sendEmail(subject, htmlMessage, reportPath);
 	}
 }

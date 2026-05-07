@@ -38,12 +38,12 @@
       <![CDATA[Testing Execution Completed !!!!]]>
     </line>
   </reporter-output>
-  <suite started-at="2026-04-15T14:53:13 IST" name="Suite" finished-at="2026-04-15T14:53:18 IST" duration-ms="4400">
+  <suite started-at="2026-04-19T21:03:43 IST" name="Suite" finished-at="2026-04-19T21:03:47 IST" duration-ms="4509">
     <groups>
     </groups>
-    <test started-at="2026-04-15T14:53:13 IST" name="All Tests" finished-at="2026-04-15T14:53:18 IST" duration-ms="4400">
+    <test started-at="2026-04-19T21:03:43 IST" name="All Tests" finished-at="2026-04-19T21:03:47 IST" duration-ms="4509">
       <class name="com.w2a.testcases.LoginTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.w2a.testcases.LoginTest@16afbd92]" started-at="2026-04-15T14:53:11 IST" name="setUp" finished-at="2026-04-15T14:53:13 IST" duration-ms="2965" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.w2a.testcases.LoginTest@16afbd92]" started-at="2026-04-19T21:03:39 IST" name="setUp" finished-at="2026-04-19T21:03:43 IST" duration-ms="3557" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Config file Loaded]]>
@@ -59,7 +59,7 @@
             </line>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginBankManager()[pri:0, instance:com.w2a.testcases.LoginTest@16afbd92]" started-at="2026-04-15T14:53:14 IST" name="loginBankManager" finished-at="2026-04-15T14:53:14 IST" duration-ms="714" status="PASS">
+        <test-method signature="loginBankManager()[pri:0, instance:com.w2a.testcases.LoginTest@16afbd92]" started-at="2026-04-19T21:03:43 IST" name="loginBankManager" finished-at="2026-04-19T21:03:44 IST" duration-ms="1356" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Clicking Bank Manager Login]]>
@@ -78,7 +78,7 @@
             </line>
           </reporter-output>
         </test-method> <!-- loginBankManager -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.w2a.testcases.LoginTest@16afbd92]" started-at="2026-04-15T14:53:18 IST" name="tearDown" finished-at="2026-04-15T14:53:18 IST" duration-ms="205" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.w2a.testcases.LoginTest@16afbd92]" started-at="2026-04-19T21:03:53 IST" name="tearDown" finished-at="2026-04-19T21:03:54 IST" duration-ms="1083" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Testing Execution Completed !!!!]]>
@@ -87,11 +87,11 @@
         </test-method> <!-- tearDown -->
       </class> <!-- com.w2a.testcases.LoginTest -->
       <class name="com.w2a.testcases.AddCustomerTest">
-        <test-method is-config="true" signature="resetBrowser()[pri:0, instance:com.w2a.testcases.AddCustomerTest@74f7d1d2]" started-at="2026-04-15T14:53:14 IST" name="resetBrowser" finished-at="2026-04-15T14:53:14 IST" duration-ms="69" status="PASS">
+        <test-method is-config="true" signature="resetBrowser()[pri:0, instance:com.w2a.testcases.AddCustomerTest@74f7d1d2]" started-at="2026-04-19T21:03:44 IST" name="resetBrowser" finished-at="2026-04-19T21:03:44 IST" duration-ms="96" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- resetBrowser -->
-        <test-method signature="addCustomer(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.w2a.testcases.AddCustomerTest@74f7d1d2]" started-at="2026-04-15T14:53:14 IST" name="addCustomer" data-provider="getData" finished-at="2026-04-15T14:53:16 IST" duration-ms="1269" status="PASS">
+        <test-method signature="addCustomer(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.w2a.testcases.AddCustomerTest@74f7d1d2]" started-at="2026-04-19T21:03:44 IST" name="addCustomer" data-provider="getData" finished-at="2026-04-19T21:03:45 IST" duration-ms="880" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -119,7 +119,7 @@
         </test-method> <!-- addCustomer -->
       </class> <!-- com.w2a.testcases.AddCustomerTest -->
       <class name="com.w2a.testcases.OpenAccountTest">
-        <test-method signature="openAccountTest(java.lang.String,java.lang.String)[pri:0, instance:com.w2a.testcases.OpenAccountTest@4b4dd216]" started-at="2026-04-15T14:53:16 IST" name="openAccountTest" data-provider="getData" finished-at="2026-04-15T14:53:18 IST" duration-ms="2302" status="PASS">
+        <test-method signature="openAccountTest(java.lang.String,java.lang.String)[pri:0, instance:com.w2a.testcases.OpenAccountTest@4b4dd216]" started-at="2026-04-19T21:03:45 IST" name="openAccountTest" data-provider="getData" finished-at="2026-04-19T21:03:47 IST" duration-ms="2130" status="PASS">
           <params>
             <param index="0">
               <value>
